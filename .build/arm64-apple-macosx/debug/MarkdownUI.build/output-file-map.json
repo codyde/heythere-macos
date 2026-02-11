@@ -1,0 +1,761 @@
+{
+  "": {
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/master.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/Blockquote.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Blockquote.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Blockquote.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Blockquote~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Blockquote.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/BulletedList.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BulletedList.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BulletedList.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BulletedList~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BulletedList.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/CodeBlock.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlock.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlock.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlock~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlock.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/Heading.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Heading.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Heading.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Heading~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Heading.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/ListContentBuilder.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListContentBuilder.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListContentBuilder.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListContentBuilder~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListContentBuilder.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/ListItem.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItem.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItem.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItem.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/MarkdownContent.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownContent.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownContent.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownContent~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownContent.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/MarkdownContentBuilder.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownContentBuilder.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownContentBuilder.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownContentBuilder~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownContentBuilder.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/NumberedList.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/NumberedList.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/NumberedList.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/NumberedList~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/NumberedList.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/Paragraph.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Paragraph.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Paragraph.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Paragraph~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Paragraph.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TaskList.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskList.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskList.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskList~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskList.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TaskListContentBuilder.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListContentBuilder.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListContentBuilder.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListContentBuilder~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListContentBuilder.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TaskListItem.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListItem.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListItem.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListItem.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TextTable.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTable.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTable.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTable~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTable.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TextTableColumn.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumn.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumn.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumn~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumn.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TextTableColumnAlignment.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumnAlignment.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumnAlignment.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumnAlignment~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumnAlignment.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TextTableColumnBuilder.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumnBuilder.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumnBuilder.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumnBuilder~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableColumnBuilder.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TextTableRow.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableRow.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableRow.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableRow~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableRow.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/TextTableRowBuilder.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableRowBuilder.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableRowBuilder.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableRowBuilder~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTableRowBuilder.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Blocks/ThematicBreak.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ThematicBreak.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ThematicBreak.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ThematicBreak~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ThematicBreak.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/Code.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Code.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Code.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Code~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Code.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/Emphasis.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Emphasis.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Emphasis.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Emphasis~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Emphasis.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/InlineContent.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineContent.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineContent.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineContent~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineContent.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/InlineContentBuilder.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineContentBuilder.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineContentBuilder.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineContentBuilder~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineContentBuilder.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/InlineImage.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineImage.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineImage.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineImage~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineImage.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/InlineLink.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineLink.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineLink.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineLink~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineLink.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/LineBreak.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/LineBreak.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/LineBreak.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/LineBreak~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/LineBreak.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/SoftBreak.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/SoftBreak.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/SoftBreak.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/SoftBreak~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/SoftBreak.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/Strikethrough.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Strikethrough.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Strikethrough.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Strikethrough~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Strikethrough.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/DSL/Inlines/Strong.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Strong.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Strong.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Strong~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Strong.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Extensibility/AssetImageProvider.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AssetImageProvider.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AssetImageProvider.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AssetImageProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AssetImageProvider.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Extensibility/AssetInlineImageProvider.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AssetInlineImageProvider.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AssetInlineImageProvider.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AssetInlineImageProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AssetInlineImageProvider.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Extensibility/CodeSyntaxHighlighter.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeSyntaxHighlighter.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeSyntaxHighlighter.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeSyntaxHighlighter~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeSyntaxHighlighter.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Extensibility/DefaultImageProvider.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/DefaultImageProvider.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/DefaultImageProvider.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/DefaultImageProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/DefaultImageProvider.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Extensibility/DefaultInlineImageProvider.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/DefaultInlineImageProvider.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/DefaultInlineImageProvider.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/DefaultInlineImageProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/DefaultInlineImageProvider.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Extensibility/ImageProvider.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageProvider.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageProvider.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageProvider.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Extensibility/InlineImageProvider.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineImageProvider.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineImageProvider.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineImageProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineImageProvider.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Parser/BlockNode+Rewrite.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+Rewrite.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+Rewrite.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+Rewrite~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+Rewrite.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Parser/BlockNode.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Parser/HTMLTag.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/HTMLTag.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/HTMLTag.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/HTMLTag~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/HTMLTag.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Parser/InlineNode+Collect.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+Collect.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+Collect.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+Collect~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+Collect.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Parser/InlineNode+Rewrite.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+Rewrite.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+Rewrite.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+Rewrite~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+Rewrite.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Parser/InlineNode.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Parser/MarkdownParser.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownParser.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownParser.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownParser~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownParser.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Renderer/AttributedStringInlineRenderer.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AttributedStringInlineRenderer.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AttributedStringInlineRenderer.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AttributedStringInlineRenderer~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/AttributedStringInlineRenderer.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Renderer/InlineTextStyles.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineTextStyles.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineTextStyles.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineTextStyles~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineTextStyles.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Renderer/TextInlineRenderer.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextInlineRenderer.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextInlineRenderer.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextInlineRenderer~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextInlineRenderer.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/BlockConfiguration.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockConfiguration.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockConfiguration.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockConfiguration.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/BlockStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/CodeBlockConfiguration.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlockConfiguration.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlockConfiguration.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlockConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlockConfiguration.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/ListBullet.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListBullet.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListBullet.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListBullet~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListBullet.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/ListMarkerConfiguration.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListMarkerConfiguration.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListMarkerConfiguration.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListMarkerConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListMarkerConfiguration.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/TableBackgroundStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBackgroundStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBackgroundStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBackgroundStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBackgroundStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/TableBorderStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/TableCellConfiguration.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableCellConfiguration.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableCellConfiguration.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableCellConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableCellConfiguration.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/BlockStyle/TaskListMarkerConfiguration.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListMarkerConfiguration.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListMarkerConfiguration.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListMarkerConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListMarkerConfiguration.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/BackgroundColor.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BackgroundColor.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BackgroundColor.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BackgroundColor~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BackgroundColor.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/EmptyTextStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/EmptyTextStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/EmptyTextStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/EmptyTextStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/EmptyTextStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/Font+FontProperties.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Font+FontProperties.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Font+FontProperties.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Font+FontProperties~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Font+FontProperties.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontCapsVariant.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontCapsVariant.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontCapsVariant.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontCapsVariant~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontCapsVariant.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontDigitVariant.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontDigitVariant.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontDigitVariant.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontDigitVariant~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontDigitVariant.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontFamily.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontFamily.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontFamily.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontFamily~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontFamily.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontFamilyVariant.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontFamilyVariant.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontFamilyVariant.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontFamilyVariant~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontFamilyVariant.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontProperties.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontProperties.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontProperties.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontProperties~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontProperties.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontPropertiesAttribute.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontPropertiesAttribute.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontPropertiesAttribute.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontPropertiesAttribute~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontPropertiesAttribute.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontSize.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontSize.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontSize.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontSize~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontSize.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontWeight.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontWeight.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontWeight.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontWeight~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontWeight.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/FontWidth.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontWidth.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontWidth.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontWidth~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FontWidth.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/ForegroundColor.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ForegroundColor.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ForegroundColor.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ForegroundColor~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ForegroundColor.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/StrikethroughStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/StrikethroughStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/StrikethroughStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/StrikethroughStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/StrikethroughStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/TextKerning.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextKerning.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextKerning.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextKerning~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextKerning.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/TextTracking.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTracking.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTracking.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTracking~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextTracking.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/Styles/UnderlineStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/UnderlineStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/UnderlineStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/UnderlineStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/UnderlineStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/TextStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/TextStyle/TextStyleBuilder.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyleBuilder.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyleBuilder.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyleBuilder~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyleBuilder.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/Theme+Basic.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+Basic.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+Basic.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+Basic~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+Basic.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/Theme+DocC.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+DocC.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+DocC.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+DocC~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+DocC.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/Theme+GitHub.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+GitHub.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+GitHub.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+GitHub~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme+GitHub.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Theme/Theme.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Theme.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/BlockNode+ColorSchemeImage.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+ColorSchemeImage.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+ColorSchemeImage.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+ColorSchemeImage~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+ColorSchemeImage.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/Color+RGBA.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Color+RGBA.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Color+RGBA.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Color+RGBA~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Color+RGBA.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/Deprecations.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Deprecations.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Deprecations.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Deprecations~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Deprecations.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/FlowLayout.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FlowLayout.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FlowLayout.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FlowLayout~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/FlowLayout.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/Indexed.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Indexed.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Indexed.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Indexed~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Indexed.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/InlineNode+PlainText.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+PlainText.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+PlainText.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+PlainText~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+PlainText.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/InlineNode+RawImageData.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+RawImageData.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+RawImageData.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+RawImageData~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineNode+RawImageData.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/Int+Roman.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Int+Roman.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Int+Roman.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Int+Roman~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Int+Roman.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/RelativeSize.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/RelativeSize.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/RelativeSize.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/RelativeSize~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/RelativeSize.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/ResizeToFit.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ResizeToFit.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ResizeToFit.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ResizeToFit~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ResizeToFit.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Utility/String+KebabCase.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/String+KebabCase.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/String+KebabCase.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/String+KebabCase~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/String+KebabCase.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/BlockMargin.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockMargin.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockMargin.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockMargin~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockMargin.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/BlockNode+View.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+View.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+View.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+View~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockNode+View.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/BlockSequence.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockSequence.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockSequence.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockSequence~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockSequence.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/BlockquoteView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockquoteView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockquoteView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockquoteView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BlockquoteView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/BulletedListView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BulletedListView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BulletedListView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BulletedListView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/BulletedListView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/CodeBlockView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlockView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlockView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlockView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/CodeBlockView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/ColumnWidthPreference.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ColumnWidthPreference.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ColumnWidthPreference.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ColumnWidthPreference~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ColumnWidthPreference.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/HeadingView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/HeadingView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/HeadingView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/HeadingView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/HeadingView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/ImageFlow.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageFlow.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageFlow.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageFlow~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageFlow.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/ListItemSequence.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItemSequence.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItemSequence.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItemSequence~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItemSequence.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/ListItemView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItemView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItemView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItemView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ListItemView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/NumberedListView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/NumberedListView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/NumberedListView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/NumberedListView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/NumberedListView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/ParagraphView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ParagraphView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ParagraphView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ParagraphView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ParagraphView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TableBackgroundView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBackgroundView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBackgroundView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBackgroundView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBackgroundView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TableBorderSelector.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderSelector.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderSelector.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderSelector~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderSelector.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TableBorderView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBorderView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TableBounds.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBounds.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBounds.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBounds~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableBounds.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TableCell.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableCell.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableCell.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableCell~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableCell.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TableView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TableView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TaskListItemView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListItemView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListItemView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListItemView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListItemView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TaskListView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TaskListView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/TextStyleAttributesReader.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyleAttributesReader.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyleAttributesReader.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyleAttributesReader~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/TextStyleAttributesReader.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Blocks/ThematicBreakView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ThematicBreakView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ThematicBreakView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ThematicBreakView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ThematicBreakView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+BaseURL.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+BaseURL.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+BaseURL.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+BaseURL~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+BaseURL.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+CodeSyntaxHighlighter.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+CodeSyntaxHighlighter.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+CodeSyntaxHighlighter.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+CodeSyntaxHighlighter~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+CodeSyntaxHighlighter.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+ImageProvider.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+ImageProvider.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+ImageProvider.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+ImageProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+ImageProvider.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+InlineImageProvider.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+InlineImageProvider.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+InlineImageProvider.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+InlineImageProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+InlineImageProvider.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+List.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+List.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+List.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+List~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+List.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+SoftBreakMode.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+SoftBreakMode.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+SoftBreakMode.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+SoftBreakMode~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+SoftBreakMode.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+Table.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+Table.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+Table.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+Table~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+Table.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+TextStyle.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+TextStyle.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+TextStyle.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+TextStyle~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+TextStyle.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Environment/Environment+Theme.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+Theme.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+Theme.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+Theme~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Environment+Theme.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Inlines/ImageView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/ImageView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Inlines/InlineText.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineText.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineText.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineText~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/InlineText.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/.build/checkouts/swift-markdown-ui/Sources/MarkdownUI/Views/Markdown.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Markdown.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Markdown.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Markdown~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/Markdown.swiftdeps"
+  }
+}

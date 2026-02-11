@@ -1,0 +1,4 @@
+module NetworkImage {
+    header "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/NetworkImage.build/NetworkImage-Swift.h"
+    requires objc
+}

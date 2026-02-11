@@ -1,0 +1,137 @@
+{
+  "": {
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/master.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/App/AppDelegate.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AppDelegate.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AppDelegate.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/App/HeyThereMacApp.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/HeyThereMacApp.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/HeyThereMacApp.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/HeyThereMacApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/HeyThereMacApp.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Models/ConnectionProfile.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConnectionProfile.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConnectionProfile.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConnectionProfile~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConnectionProfile.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Models/Models.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/Models.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/Models.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/Models.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Services/APIClient.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/APIClient.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/APIClient.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/APIClient~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/APIClient.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Services/KeychainHelper.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/KeychainHelper.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/KeychainHelper.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/KeychainHelper~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/KeychainHelper.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/ViewModels/AuthViewModel.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AuthViewModel.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AuthViewModel.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AuthViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AuthViewModel.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/ViewModels/ChatViewModel.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ChatViewModel.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ChatViewModel.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ChatViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ChatViewModel.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/ViewModels/ConversationListViewModel.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConversationListViewModel.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConversationListViewModel.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConversationListViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConversationListViewModel.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/ViewModels/QuickChatViewModel.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatViewModel.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatViewModel.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatViewModel.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/AuthView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AuthView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AuthView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AuthView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/AuthView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/ChatView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ChatView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ChatView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ChatView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ChatView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/CodeHighlighter.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/CodeHighlighter.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/CodeHighlighter.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/CodeHighlighter~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/CodeHighlighter.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/ConnectionProfilesView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConnectionProfilesView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConnectionProfilesView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConnectionProfilesView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConnectionProfilesView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/ConversationListView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConversationListView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConversationListView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConversationListView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ConversationListView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/MainView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/MainView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/MainView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/MainView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/MainView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/MessageBubble.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/MessageBubble.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/MessageBubble.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/MessageBubble~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/MessageBubble.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/QuickChat/QuickChatPanelController.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatPanelController.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatPanelController.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatPanelController~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatPanelController.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/QuickChat/QuickChatView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/QuickChatView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/SettingsView.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/SettingsView.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/SettingsView.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/ToolCallIndicator.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ToolCallIndicator.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ToolCallIndicator.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ToolCallIndicator~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/ToolCallIndicator.swiftdeps"
+  },
+  "/Users/codydearkland/AppleDroid/HeyThereMac/Sources/HeyThereMac/Views/TypingIndicator.swift": {
+    "dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/TypingIndicator.d",
+    "object": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/TypingIndicator.swift.o",
+    "swiftmodule": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/TypingIndicator~partial.swiftmodule",
+    "swift-dependencies": "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/HeyThereMac.build/TypingIndicator.swiftdeps"
+  }
+}

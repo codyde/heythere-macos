@@ -1,0 +1,4 @@
+module MarkdownUI {
+    header "/Users/codydearkland/AppleDroid/HeyThereMac/.build/arm64-apple-macosx/debug/MarkdownUI.build/MarkdownUI-Swift.h"
+    requires objc
+}

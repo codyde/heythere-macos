@@ -1,0 +1,469 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		009CF6FEEB825662752DD171 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61517A3BC89DBA16FB4E1EB5 /* AuthView.swift */; };
+		0BEF1444AD76D17F0DCA187A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C0330D52B569F246CD2F7C0 /* Models.swift */; };
+		17037B93255AD2D54EAF6AAC /* HeyThereMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7B90D8E2278DE25CE1A7FF4 /* HeyThereMacApp.swift */; };
+		19618108C42DF9EF73DFDB2C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0A0264C81F138D78D95758 /* AppDelegate.swift */; };
+		1C94B5D7FCA3794EB1AC7A66 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD770B527D075FB11DE110F8 /* ChatView.swift */; };
+		1D313DB75EC2C2F4D4C6DC6B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FD3FD8F6606DF94F2AA0113 /* SettingsView.swift */; };
+		31A6F54A818535D28D2AB834 /* QuickChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0BFF2528550BA03EC5BA5C /* QuickChatViewModel.swift */; };
+		37BDA572BC472D15C9D1C538 /* CodeHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF0820F5DB866AA969D944A /* CodeHighlighter.swift */; };
+		3F38BA956E4D728BF8ECD2C5 /* ConversationListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E506557CB6EF82638757D954 /* ConversationListViewModel.swift */; };
+		3F6E01AB7BC5369CA04DC90E /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D40E94753D4E870649AAD77 /* APIClient.swift */; };
+		49151152BCBB8B5396875D71 /* QuickChatPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 114902E2DAACFF6D2C5F3B07 /* QuickChatPanelController.swift */; };
+		51460F5CFDA98127801B1880 /* ConnectionProfilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F133EFA3D06058B50A4A5149 /* ConnectionProfilesView.swift */; };
+		5A9914CAC265D271D52B0D5C /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2735A901C63DC20A3E840B33 /* ChatViewModel.swift */; };
+		5AD3A550D12F06A7808030CB /* ToolCallIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B438B58A7DC54FA62ED2488 /* ToolCallIndicator.swift */; };
+		5D372933803790930DC45CF0 /* ConnectionProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41F2FCDAD6D47E805351ECD /* ConnectionProfile.swift */; };
+		630A6F071E7DCEF13A3ABCD7 /* QuickChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDAAB61C291F046B6A73767A /* QuickChatView.swift */; };
+		6E3EE8685B7ED514F9BD00F0 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14A05D935210DDD1670DAE10 /* KeychainHelper.swift */; };
+		848525E8EC28DB5091923A2C /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89B5DB296974FAA5AEB7B2B7 /* AuthViewModel.swift */; };
+		8EA723FEA767E2FF9C00A001 /* TypingIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC31C796221702EF8FAE6856 /* TypingIndicator.swift */; };
+		A48A9166BEC1AFBF90711448 /* ConversationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A16D1369AB3C03BACBBF2A1 /* ConversationListView.swift */; };
+		D2E3AB29B18AA4F3766E9162 /* MarkdownUI in Frameworks */ = {isa = PBXBuildFile; productRef = 7C2226920C719FC4D350F03B /* MarkdownUI */; };
+		D6EF5389B2D47D3279D60C82 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0EC04B84328A342FDAAFB71 /* MainView.swift */; };
+		E9F0C18FCC1FC5115C466824 /* MessageBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052FB3E34714D4C5505C69FA /* MessageBubble.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		052FB3E34714D4C5505C69FA /* MessageBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubble.swift; sourceTree = "<group>"; };
+		0AC39F41AB6D8CD13EE3C852 /* HeyThereMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HeyThereMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0D40E94753D4E870649AAD77 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		114902E2DAACFF6D2C5F3B07 /* QuickChatPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickChatPanelController.swift; sourceTree = "<group>"; };
+		14A05D935210DDD1670DAE10 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		1A16D1369AB3C03BACBBF2A1 /* ConversationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationListView.swift; sourceTree = "<group>"; };
+		2735A901C63DC20A3E840B33 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		2A0BFF2528550BA03EC5BA5C /* QuickChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickChatViewModel.swift; sourceTree = "<group>"; };
+		61517A3BC89DBA16FB4E1EB5 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		6FD3FD8F6606DF94F2AA0113 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7B438B58A7DC54FA62ED2488 /* ToolCallIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolCallIndicator.swift; sourceTree = "<group>"; };
+		89B5DB296974FAA5AEB7B2B7 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		8C0330D52B569F246CD2F7C0 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B0EC04B84328A342FDAAFB71 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		BC0A0264C81F138D78D95758 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BD770B527D075FB11DE110F8 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		C7B90D8E2278DE25CE1A7FF4 /* HeyThereMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeyThereMacApp.swift; sourceTree = "<group>"; };
+		CDAAB61C291F046B6A73767A /* QuickChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickChatView.swift; sourceTree = "<group>"; };
+		DAF0820F5DB866AA969D944A /* CodeHighlighter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeHighlighter.swift; sourceTree = "<group>"; };
+		E506557CB6EF82638757D954 /* ConversationListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationListViewModel.swift; sourceTree = "<group>"; };
+		F133EFA3D06058B50A4A5149 /* ConnectionProfilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionProfilesView.swift; sourceTree = "<group>"; };
+		F41F2FCDAD6D47E805351ECD /* ConnectionProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionProfile.swift; sourceTree = "<group>"; };
+		FC31C796221702EF8FAE6856 /* TypingIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingIndicator.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0F68DA604314DBBB0A577763 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2E3AB29B18AA4F3766E9162 /* MarkdownUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0468BC2B3C64343C0D383087 /* QuickChat */ = {
+			isa = PBXGroup;
+			children = (
+				114902E2DAACFF6D2C5F3B07 /* QuickChatPanelController.swift */,
+				CDAAB61C291F046B6A73767A /* QuickChatView.swift */,
+			);
+			path = QuickChat;
+			sourceTree = "<group>";
+		};
+		0AA619A54B42813711503A77 = {
+			isa = PBXGroup;
+			children = (
+				1075939105C47C01FC18930F /* HeyThereMac */,
+				4DE387B5FDA5B40B64EAD69B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1075939105C47C01FC18930F /* HeyThereMac */ = {
+			isa = PBXGroup;
+			children = (
+				14D02710AD2DAE41DF67B467 /* App */,
+				EA20D9FFFD794ACD97BC8EE3 /* Models */,
+				90E000D5925BBEF71C1A4E4C /* Services */,
+				405E496EAC95D2A013552312 /* ViewModels */,
+				6147EE85890663B4FA01A22D /* Views */,
+			);
+			name = HeyThereMac;
+			path = Sources/HeyThereMac;
+			sourceTree = "<group>";
+		};
+		14D02710AD2DAE41DF67B467 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BC0A0264C81F138D78D95758 /* AppDelegate.swift */,
+				C7B90D8E2278DE25CE1A7FF4 /* HeyThereMacApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		405E496EAC95D2A013552312 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				89B5DB296974FAA5AEB7B2B7 /* AuthViewModel.swift */,
+				2735A901C63DC20A3E840B33 /* ChatViewModel.swift */,
+				E506557CB6EF82638757D954 /* ConversationListViewModel.swift */,
+				2A0BFF2528550BA03EC5BA5C /* QuickChatViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4DE387B5FDA5B40B64EAD69B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0AC39F41AB6D8CD13EE3C852 /* HeyThereMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6147EE85890663B4FA01A22D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0468BC2B3C64343C0D383087 /* QuickChat */,
+				61517A3BC89DBA16FB4E1EB5 /* AuthView.swift */,
+				BD770B527D075FB11DE110F8 /* ChatView.swift */,
+				DAF0820F5DB866AA969D944A /* CodeHighlighter.swift */,
+				F133EFA3D06058B50A4A5149 /* ConnectionProfilesView.swift */,
+				1A16D1369AB3C03BACBBF2A1 /* ConversationListView.swift */,
+				B0EC04B84328A342FDAAFB71 /* MainView.swift */,
+				052FB3E34714D4C5505C69FA /* MessageBubble.swift */,
+				6FD3FD8F6606DF94F2AA0113 /* SettingsView.swift */,
+				7B438B58A7DC54FA62ED2488 /* ToolCallIndicator.swift */,
+				FC31C796221702EF8FAE6856 /* TypingIndicator.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		90E000D5925BBEF71C1A4E4C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0D40E94753D4E870649AAD77 /* APIClient.swift */,
+				14A05D935210DDD1670DAE10 /* KeychainHelper.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		EA20D9FFFD794ACD97BC8EE3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F41F2FCDAD6D47E805351ECD /* ConnectionProfile.swift */,
+				8C0330D52B569F246CD2F7C0 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B0853B5FAF56A3D235899FAA /* HeyThereMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9542B6197D8A3CA375C92A6 /* Build configuration list for PBXNativeTarget "HeyThereMac" */;
+			buildPhases = (
+				AF687AC08FAF2176A37FF9B7 /* Sources */,
+				0F68DA604314DBBB0A577763 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HeyThereMac;
+			packageProductDependencies = (
+				7C2226920C719FC4D350F03B /* MarkdownUI */,
+			);
+			productName = HeyThereMac;
+			productReference = 0AC39F41AB6D8CD13EE3C852 /* HeyThereMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		611AF5DEAC69318428E86952 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B0853B5FAF56A3D235899FAA = {
+						DevelopmentTeam = 6NCJTNDL43;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 08B1D83B97B28F60F9F1CE3B /* Build configuration list for PBXProject "HeyThereMac" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0AA619A54B42813711503A77;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4F68A429F6CA21160AE7D0EB /* XCRemoteSwiftPackageReference "swift-markdown-ui" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B0853B5FAF56A3D235899FAA /* HeyThereMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF687AC08FAF2176A37FF9B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F6E01AB7BC5369CA04DC90E /* APIClient.swift in Sources */,
+				19618108C42DF9EF73DFDB2C /* AppDelegate.swift in Sources */,
+				009CF6FEEB825662752DD171 /* AuthView.swift in Sources */,
+				848525E8EC28DB5091923A2C /* AuthViewModel.swift in Sources */,
+				1C94B5D7FCA3794EB1AC7A66 /* ChatView.swift in Sources */,
+				5A9914CAC265D271D52B0D5C /* ChatViewModel.swift in Sources */,
+				37BDA572BC472D15C9D1C538 /* CodeHighlighter.swift in Sources */,
+				5D372933803790930DC45CF0 /* ConnectionProfile.swift in Sources */,
+				51460F5CFDA98127801B1880 /* ConnectionProfilesView.swift in Sources */,
+				A48A9166BEC1AFBF90711448 /* ConversationListView.swift in Sources */,
+				3F38BA956E4D728BF8ECD2C5 /* ConversationListViewModel.swift in Sources */,
+				17037B93255AD2D54EAF6AAC /* HeyThereMacApp.swift in Sources */,
+				6E3EE8685B7ED514F9BD00F0 /* KeychainHelper.swift in Sources */,
+				D6EF5389B2D47D3279D60C82 /* MainView.swift in Sources */,
+				E9F0C18FCC1FC5115C466824 /* MessageBubble.swift in Sources */,
+				0BEF1444AD76D17F0DCA187A /* Models.swift in Sources */,
+				49151152BCBB8B5396875D71 /* QuickChatPanelController.swift in Sources */,
+				630A6F071E7DCEF13A3ABCD7 /* QuickChatView.swift in Sources */,
+				31A6F54A818535D28D2AB834 /* QuickChatViewModel.swift in Sources */,
+				1D313DB75EC2C2F4D4C6DC6B /* SettingsView.swift in Sources */,
+				5AD3A550D12F06A7808030CB /* ToolCallIndicator.swift in Sources */,
+				8EA723FEA767E2FF9C00A001 /* TypingIndicator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0363EF75029D516C2F2327A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1404A25B43C62CD9D3648477 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		40646FA1BEA21589D1061FF7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HeyThereMac.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6NCJTNDL43;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_GENERATION_MODE = GeneratedByXcode;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = buildwithcode.HeyThere;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E59714BB6D12AC804C862448 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HeyThereMac.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6NCJTNDL43;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_GENERATION_MODE = GeneratedByXcode;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = buildwithcode.HeyThere;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		08B1D83B97B28F60F9F1CE3B /* Build configuration list for PBXProject "HeyThereMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0363EF75029D516C2F2327A5 /* Debug */,
+				1404A25B43C62CD9D3648477 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D9542B6197D8A3CA375C92A6 /* Build configuration list for PBXNativeTarget "HeyThereMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40646FA1BEA21589D1061FF7 /* Debug */,
+				E59714BB6D12AC804C862448 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4F68A429F6CA21160AE7D0EB /* XCRemoteSwiftPackageReference "swift-markdown-ui" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gonzalezreal/swift-markdown-ui";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7C2226920C719FC4D350F03B /* MarkdownUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4F68A429F6CA21160AE7D0EB /* XCRemoteSwiftPackageReference "swift-markdown-ui" */;
+			productName = MarkdownUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 611AF5DEAC69318428E86952 /* Project object */;
+}
